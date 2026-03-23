@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Weather Predictor</h1>
+
+        <div class="all">
+            <input type="text" id="city" placeholder="Enter City">
+            <button id="weather" onclick="check()">check weather</button>
+
+            <div id="result">
+            <p id="temp"></p>
+            <h3>Temperature🌡️</h3>
+             </div>
+             <div class="winds">
+                <div id="wind">
+                    <p id="speed"></p>
+                    <h3>windspeed💨</h3>
+                </div>
+                <div id="windhumidity">
+                    <p id="humidity"></p>
+                    <h3>Windhumidity</h3>
+                </div>
+             </div>
+
+        </div>
+
+    </div>
+     </div>
+</body>
+<script src="script.js"></script>
+</html>
